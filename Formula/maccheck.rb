@@ -1,8 +1,8 @@
 class Maccheck < Formula
   desc "One-command health and buyability check for refurbished Macs"
   homepage "https://github.com/yeswaraditya/maccheck"
-  url "https://github.com/yeswaraditya/maccheck/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "96c4597c2cdda3b9d570f41d25cd076ce5871dcd43de945a86ce4d78e4521a92"
+  url "https://github.com/yeswaraditya/maccheck/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "70fc6f336f5db05fc9bcabb123e03ae35fcf9270dbce7f59b297a4b5a38f1482"
   license "MIT"
 
   depends_on "python@3.12"
@@ -12,6 +12,6 @@ class Maccheck < Formula
   end
 
   test do
-    system "#{bin}/maccheck"
+    system "#{bin}/maccheck", "--version"
   end
 end
